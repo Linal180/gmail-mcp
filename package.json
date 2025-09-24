@@ -1,0 +1,51 @@
+{
+  "name": "gmail-mcp-server",
+  "version": "1.0.0",
+  "description": "Gmail MCP Server - Comprehensive Gmail integration for Model Context Protocol",
+  "main": "gmail-true-mcp.ts",
+  "scripts": {
+    "test": "npx ts-node src/gmail-test.ts",
+    "demo": "npx ts-node demo.ts",
+    "build": "tsc",
+    "lint": "eslint src/*.ts",
+    "lint:fix": "eslint src/*.ts --fix",
+    "type-check": "tsc --noEmit",
+    "start": "npx ts-node src/gmail-true-mcp.ts",
+    "generate-token": "npx ts-node generate-token.ts",
+    "setup": "./setup.sh"
+  },
+  "keywords": [
+    "gmail",
+    "mcp",
+    "model-context-protocol",
+    "email",
+    "automation",
+    "oauth2",
+    "typescript"
+  ],
+  "author": "Muhammad Amir Nisar (Linal180)",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "googleapis": "^128.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "ts-node": "^10.0.0",
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/gmail-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/gmail-mcp-server/issues"
+  },
+  "homepage": "https://github.com/your-org/gmail-mcp-server#readme"
+}
